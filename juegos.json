@@ -1,17 +1,95 @@
 [
   {
+    "id": "grupo-01",
+    "repo": "../grupo-01-2026",
+    "descripcion": "Un roguelike inspirado en The Binding of Isaac. Recorré las habitaciones y juntá ítems que mejoran al personaje. Cuando derrotás al jefe aparece la trampilla para bajar.",
+    "controles": [["W A S D", "Moverse"], ["← ↑ → ↓", "Disparar lágrimas"], ["E", "Poner una bomba"], ["Enter", "Elegir personaje"]]
+  },
+  {
+    "id": "grupo-02",
+    "repo": "../grupo-02-2026",
+    "descripcion": "Comé todas las bolitas sin que te atrapen los fantasmas. Con la bolita grande Pacman se duplica, y la copia se maneja con otras teclas.",
+    "controles": [["← ↑ → ↓", "Mover a Pacman"], ["W A S D", "Mover a la copia"]]
+  },
+  {
     "id": "grupo-03",
     "repo": "../grupo-03-2026",
-    "path": "wollok/mi-juego-en-wollok"
+    "descripcion": "Rick recorre el multiverso entre monstruos que lo persiguen. Con líquido de portal abre portales, y tiene que comerse la espinaca antes de que se la robe el zorro.",
+    "controles": [["← ↑ → ↓", "Moverse"], ["Espacio", "Atacar"], ["E", "Comer espinaca"], ["Enter", "Abrir un portal"]]
+  },
+  {
+    "id": "grupo-04",
+    "repo": "../grupo-04-2026",
+    "descripcion": "Un Bomberman con gatos y tres niveles. Al romper objetos aparecen powerups, y entre nivel y nivel hay una tienda para cambiar de personaje.",
+    "controles": [["W A S D", "Moverse"], ["E", "Poner bomba o nuke"], ["← ↑ → ↓", "Mover la mira o saltar"], ["F G H J", "Canjear skin en la tienda"], ["Espacio", "Avanzar de nivel"]]
+  },
+  {
+    "id": "grupo-05",
+    "repo": "../grupo-05-2026",
+    "titulo": "Pepita Game",
+    "descripcion": "Tres niveles de mazmorra con serpientes, ladrones y fantasmas. Para ganar, conseguí la llave de la puerta y llegá a la salida antes de quedarte sin corazones.",
+    "controles": [["← ↑ → ↓", "Moverse"], ["Q", "Atacar"], ["P", "Tomar una poción"], ["R", "Reiniciar el nivel"], ["M", "Volver al menú"]]
+  },
+  {
+    "id": "grupo-06",
+    "repo": "../grupo-06-2026",
+    "descripcion": "Sos un fantasma que come pepitas y escapa de cuatro Pacman, al revés del juego original. La frutilla te da 10 segundos para comértelos.",
+    "controles": [["← ↑ → ↓", "Moverse"], ["↑ ↑ ↓ ↓ ← → ← →", "Código secreto"]]
+  },
+  {
+    "id": "grupo-07",
+    "repo": "../grupo-07-2026",
+    "descripcion": "Kratos pelea contra ocho jefes de la mitología hasta llegar a Zeus. En las salas opcionales hay armas y protecciones que facilitan los combates.",
+    "controles": [["← ↑ → ↓", "Mover a Kratos"], ["A", "Atacar al jefe"], ["P", "Usar una poción"], ["V", "Ver vida, escudo y daño"], ["R", "Reiniciar al perder"]]
   },
   {
     "id": "grupo-08",
     "repo": "../grupo-08-2026",
-    "path": "juegoMazmorra"
+    "descripcion": "Un aventurero cruza cuatro salas de una mazmorra hasta la guarida del Demonio. Los objetos que junta van a una barra de cinco espacios y se usan con los números.",
+    "controles": [["W A S D", "Moverse"], ["Espacio", "Golpear"], ["1 a 5", "Usar el objeto del slot"], ["E", "Tomar una poción"], ["R", "Reiniciar"]]
+  },
+  {
+    "id": "grupo-09",
+    "repo": "../grupo-09-2026",
+    "titulo": "SokoLoL",
+    "descripcion": "Empujá cada bloque hasta su casillero de destino sin que ninguno quede atrapado. Cada tipo de bloque se mueve distinto.",
+    "controles": [["← ↑ → ↓", "Moverse"], ["R", "Reiniciar el nivel"]]
+  },
+  {
+    "id": "grupo-10",
+    "repo": "../grupo-10-2026",
+    "descripcion": "Pacman avanza solo y las flechas lo hacen girar. Comé los puntitos y las frutas sin chocar con los fantasmas. Con dos jugadores, el segundo maneja a un Pacman malvado.",
+    "controles": [["1 o 2", "Elegir cantidad de jugadores"], ["← ↑ → ↓", "Girar a Pacman"], ["W A S D", "Mover al Pacman malvado"]]
+  },
+  {
+    "id": "grupo-11",
+    "repo": "../grupo-11-2026",
+    "descripcion": "En cada uno de los cinco niveles hay que eliminar a todos los enemigos. Algunos ladrillos esconden mejoras, y el fantasma violeta atraviesa paredes y no muere con las bombas.",
+    "controles": [["← ↑ → ↓ o W A S D", "Moverse"], ["Espacio", "Poner una bomba"]]
   },
   {
     "id": "grupo-12",
     "repo": "../grupo-12-2026",
-    "path": "tp-objetos"
+    "descripcion": "Pacman con una zona segura donde los fantasmas no entran, portales que llevan de un extremo del mapa al otro y frutas que congelan a los fantasmas o aceleran a Pacman.",
+    "controles": [["W A S D", "Moverse"]]
+  },
+  {
+    "id": "grupo-13",
+    "repo": "../grupo-13-2026",
+    "descripcion": "Hay bombas débiles, normales y fuertes, y se pueden empujar después de ponerlas. Los enemigos te persiguen o se mueven al azar, y no pueden pisar los pisos seguros.",
+    "controles": [["← ↑ → ↓", "Moverse"], ["Espacio", "Poner una bomba"], ["B", "Cambiar tipo de bomba"]]
+  },
+  {
+    "id": "grupo-14",
+    "repo": "../grupo-14-2026",
+    "titulo": "Rappi Game",
+    "descripcion": "Un repartidor de Rappi toma un atajo por las alcantarillas para entregar un pedido. En el camino hay enemigos, puertas que se abren con llave y una calle llena de autos.",
+    "controles": [["Enter", "Empezar"], ["← ↑ → ↓", "Moverse"]]
+  },
+  {
+    "id": "grupo-15",
+    "repo": "../grupo-15-2026",
+    "descripcion": "Es el primer día de cursada y la estudiante se quedó dormida. Para entrar al aula tiene que vencer a todos los enemigos y conseguir la llave.",
+    "controles": [["← ↑ → ↓", "Caminar"], ["Espacio", "Tirar un bollo de papel"], ["R", "Reiniciar"]]
   }
 ]
