@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>try{const t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.classList.add(t)}catch{}</script>
+  <title>PdPacman · Grupo 10 · Juegos de PdeP</title>
+  <meta name="description" content="Pacman avanza solo y las flechas lo hacen girar. Comé los puntitos y las frutas sin chocar con los fantasmas. Con dos jugadores, el segundo maneja a un Pacman malvado." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PdPacman · Grupo 10 · Juegos de PdeP" />
+  <meta property="og:description" content="Pacman avanza solo y las flechas lo hacen girar. Comé los puntitos y las frutas sin chocar con los fantasmas. Con dos jugadores, el segundo maneja a un Pacman malvado." />
+  <meta property="og:url" content="https://pdep-lunes.github.io/juegos/grupo-10/" />
+  <meta property="og:image" content="https://pdep-lunes.github.io/juegos/grupo-10/portada.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ctext%20y%3D%22.9em%22%20font-size%3D%2290%22%3E%F0%9F%8E%AE%3C%2Ftext%3E%3C%2Fsvg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code&family=Lora:wght@600&family=Work+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../lib/juegos.css" />
+  <script src="../lib/p5.min.js" defer></script>
+  <script src="../lib/p5.sound.min.js" defer></script>
+  <script src="../lib/game-index.js" defer></script>
+  <script src="../lib/jugar.js" defer></script>
+</head>
+<body class="juego">
+  <header class="barra">
+    <a class="boton boton-fantasma" href="../"><svg class="icono" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Juegos</span></a>
+    <div class="barra-titulo">
+      <h1>PdPacman</h1>
+      <span class="grupo">Grupo 10</span>
+    </div>
+    <div class="barra-acciones">
+      <button class="boton boton-fantasma" id="reiniciar" type="button" disabled><svg class="icono" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg><span>Reiniciar</span></button>
+      <button class="boton boton-fantasma" id="completa" type="button" aria-pressed="false" hidden>
+        <span class="icono-cruzado"><span data-icono="expandir"><svg class="icono" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span><span data-icono="contraer"><svg class="icono" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 3v3a2 2 0 0 1-2 2H3M21 8h-3a2 2 0 0 1-2-2V3M3 16h3a2 2 0 0 1 2 2v3M16 21v-3a2 2 0 0 1 2-2h3"/></svg></span></span>
+        <span>Pantalla completa</span>
+      </button>
+    </div>
+  </header>
+  <main class="sala">
+    <section class="escenario" data-estado="cargando" aria-label="Juego" tabindex="-1">
+      <div id="game"></div>
+      <div class="cartel">
+        <img class="cartel-fondo" src="portada.jpg" alt="" />
+        <div class="cartel-contenido" aria-live="polite">
+          <p class="cartel-cargando">Cargando el juego…</p>
+          <button class="boton-jugar" id="jugar" type="button"><svg class="triangulo" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg><span>Jugar</span></button>
+          <p class="cartel-pista">o apretá <kbd>Enter</kbd></p>
+          <div class="cartel-error">
+            <p><strong>El juego tuvo un error</strong></p>
+            <p class="cartel-error-detalle" id="error-detalle"></p>
+            <button class="boton boton-claro" id="reintentar" type="button"><svg class="icono" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg><span>Reintentar</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <aside class="ficha">
+      <p class="ficha-descripcion">Pacman avanza solo y las flechas lo hacen girar. Comé los puntitos y las frutas sin chocar con los fantasmas. Con dos jugadores, el segundo maneja a un Pacman malvado.</p>
+      <h2>Controles</h2>
+      <dl class="controles">
+        <div><dt><span class="teclas juntas"><kbd>1</kbd></span><span>o</span><span class="teclas juntas"><kbd>2</kbd></span></dt><dd>Elegir cantidad de jugadores</dd></div>
+        <div><dt><span class="teclas juntas"><kbd>←</kbd><kbd>↑</kbd><kbd>→</kbd><kbd>↓</kbd></span></dt><dd>Girar a Pacman</dd></div>
+        <div><dt><span class="teclas juntas"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span></dt><dd>Mover al Pacman malvado</dd></div>
+      </dl>
+      <p class="aviso-tactil">Este juego se juega con teclado. Abrilo desde una computadora.</p>
+      <a class="ficha-codigo" href="https://github.com/pdep-lunes/grupo-10-2026/tree/90f23df/wollok/juego"><svg class="icono" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg><span>Ver el código en GitHub</span><code>90f23df</code></a>
+    </aside>
+  </main>
+</body>
+</html>
