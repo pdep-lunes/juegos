@@ -9,7 +9,8 @@
     "id": "grupo-02",
     "repo": "../grupo-02-2026",
     "descripcion": "Comé todas las bolitas sin que te atrapen los fantasmas. Con la bolita grande Pacman se duplica, y la copia se maneja con otras teclas.",
-    "controles": [["← ↑ → ↓", "Mover a Pacman"], ["W A S D", "Mover a la copia"]]
+    "controles": [["← ↑ → ↓", "Mover a Pacman"], ["W A S D", "Mover a la copia"]],
+    "excluir": ["demo.gif"]
   },
   {
     "id": "grupo-03",
@@ -71,20 +72,23 @@
     "id": "grupo-12",
     "repo": "../grupo-12-2026",
     "descripcion": "Pacman con una zona segura donde los fantasmas no entran, portales que llevan de un extremo del mapa al otro y frutas que congelan a los fantasmas o aceleran a Pacman.",
-    "controles": [["W A S D", "Moverse"]]
+    "controles": [["W A S D", "Moverse"]],
+    "excluir": ["demostracion.gif"]
   },
   {
     "id": "grupo-13",
     "repo": "../grupo-13-2026",
     "descripcion": "Hay bombas débiles, normales y fuertes, y se pueden empujar después de ponerlas. Los enemigos te persiguen o se mueven al azar, y no pueden pisar los pisos seguros.",
-    "controles": [["← ↑ → ↓", "Moverse"], ["Espacio", "Poner una bomba"], ["B", "Cambiar tipo de bomba"]]
+    "controles": [["← ↑ → ↓", "Moverse"], ["Espacio", "Poner una bomba"], ["B", "Cambiar tipo de bomba"]],
+    "excluir": ["gif.gif"]
   },
   {
     "id": "grupo-14",
     "repo": "../grupo-14-2026",
     "titulo": "Rappi Game",
     "descripcion": "Un repartidor de Rappi toma un atajo por las alcantarillas para entregar un pedido. En el camino hay enemigos, puertas que se abren con llave y una calle llena de autos.",
-    "controles": [["Enter", "Empezar"], ["← ↑ → ↓", "Moverse"]]
+    "controles": [["Enter", "Empezar"], ["← ↑ → ↓", "Moverse"]],
+    "excluir": ["Gif_jugando.gif", "gameplay2.gif"]
   },
   {
     "id": "grupo-15",

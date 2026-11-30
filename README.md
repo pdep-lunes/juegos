@@ -64,4 +64,6 @@ Cada entrada de `juegos.json`:
 
 En `controles`, cada palabra se muestra como tecla salvo las que van en minúscula (`o`, `a`),
 que quedan como texto: `"← ↑ → ↓ o W A S D"`. Opcionales: `"path"` si el repo tiene más de un
-`.wpgm` y `"ref"` para publicar otra rama o commit (por defecto `origin/main`).
+`.wpgm`, `"ref"` para publicar otra rama o commit (por defecto `origin/main`) y `"excluir"`, una lista
+de assets (relativos a la carpeta de assets) que el juego no usa y no hace falta publicar ni precargar,
+como un GIF de demo para el README: `"excluir": ["demo.gif"]`.

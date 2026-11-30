@@ -97,7 +97,12 @@ const buildFrom = (juego, projectDir, { sha, codeUrl }) => {
   const main = sources.find(s => s.name.endsWith('.wpgm')).name.replace(/\.wpgm$/, '').replace(/\//g, '.')
 
   const assetsDir = path.join(projectDir, assetsFolder)
-  const assets = fs.existsSync(assetsDir) ? walk(assetsDir).filter(f => ASSET_EXT.includes(path.extname(f).toLowerCase())) : []
+  // `excluir` en juegos.json saca assets que el juego no usa (p. ej. un GIF de demo para el README),
+  // porque LocalGame precarga todas las imágenes de game.json.
+  const excluir = new Set(juego.excluir ?? [])
+  const assets = fs.existsSync(assetsDir)
+    ? walk(assetsDir).filter(f => ASSET_EXT.includes(path.extname(f).toLowerCase()) && !excluir.has(f))
+    : []
   for (const asset of assets) {
     const target = path.join(outDir, 'assets', asset)
     fs.mkdirSync(path.dirname(target), { recursive: true })
